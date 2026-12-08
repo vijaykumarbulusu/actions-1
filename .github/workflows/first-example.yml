@@ -4,11 +4,14 @@ jobs:
     first_job:
         runs-on: ubuntu-latest
         steps: 
-             - name: Welcom message
+             - name: Checkout Repo
+               uses: actions/checkout@v7
+
+             - name: Welcome message
                run: echo "My first GitHub actions Job"
 
              - name: List files
-               run: ls
+               run: ls -l
 
              - name: Read file
                run: cat README.md
